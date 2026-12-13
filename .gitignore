@@ -1,0 +1,9 @@
+/build/
+*.p12
+*.jks
+*.keystore
+pass.txt
+*.apk
+*.idsig
+local.properties
+.idea/
